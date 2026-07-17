@@ -3068,6 +3068,7 @@ Translation tools and services to enable AI assistants to translate content betw
 ### 🎙️ <a name="speech-to-text"></a>Speech-to-Text
 
 - [eviscerations/whisper-windows-mcp](https://github.com/eviscerations/whisper-windows-mcp) [![eviscerations/whisper-windows-mcp MCP server](https://glama.ai/mcp/servers/eviscerations/whisper-windows-mcp/badges/score.svg)](https://glama.ai/mcp/servers/eviscerations/whisper-windows-mcp) 📇 🏠 🪟 - Windows-native local audio and video transcription using whisper.cpp with Vulkan GPU acceleration. No cloud APIs, no Python. Batch processing, multilingual support, model management, and background job handling built in.
+- [modelscope/FunASR](https://github.com/modelscope/FunASR/tree/main/examples/mcp_server) [![modelscope/FunASR MCP server](https://glama.ai/mcp/servers/modelscope/FunASR/badges/score.svg)](https://glama.ai/mcp/servers/modelscope/FunASR) 🐍 🏠 🍎 🐧 - Local speech recognition MCP server powered by SenseVoiceSmall, with automatic Mandarin, Cantonese, English, Japanese, and Korean transcription and VAD segmentation.
 - [spokenmd/spoken](https://github.com/spokenmd/spoken) [![spokenmd/spoken MCP server](https://glama.ai/mcp/servers/spokenmd/spoken/badges/score.svg)](https://glama.ai/mcp/servers/spokenmd/spoken) 📇 ☁️ - Fetch published podcast transcripts as clean Markdown with real speaker names (not "Speaker 1") via the [Spoken](https://spoken.md) API. Search episodes, get transcripts, check credit balance.
 
 ### 🎧 <a name="text-to-speech"></a>Text-to-Speech
