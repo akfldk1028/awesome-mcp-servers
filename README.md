@@ -107,6 +107,7 @@ Checkout [awesome-mcp-clients](https://github.com/punkpeye/awesome-mcp-clients/)
 * 🎯 - [Marketing](#marketing)
 * 📊 - [Monitoring](#monitoring)
 * 🎥 - [Multimedia Process](#multimedia-process)
+* ✍️ - [Natural Language Processing](#natural-language-processing)
 * 🖥️ - [OS Automation](#os-automation)
 * 🎙️ - [Podcasts](#podcasts)
 * 📋 - [Product Management](#product-management)
@@ -2508,6 +2509,12 @@ Provides the ability to handle multimedia, such as audio and video editing, play
 - [verIdyia/autoeq-mcp](https://github.com/verIdyia/autoeq-mcp) [![autoeq-mcp MCP server](https://glama.ai/mcp/servers/verIdyia/autoeq-mcp/badges/score.svg)](https://glama.ai/mcp/servers/verIdyia/autoeq-mcp) 🐍 🏠 🍎 🪟 🐧 - Headphone/IEM equalization database with 8,800+ models from AutoEQ. Search by name or sound signature, get parametric EQ settings, compare headphones band-by-band, and browse Harman preference score rankings. Includes automatic sound signature classification (Neutral, Warm, Bright, Dark, V-shaped, etc.).
 - [rendobar/mcp](https://github.com/rendobar/mcp) [![rendobar/mcp MCP server](https://glama.ai/mcp/servers/rendobar/mcp/badges/score.svg)](https://glama.ai/mcp/servers/rendobar/mcp) 🎖️ 📇 ☁️ - Submit media-processing jobs to the Rendobar API and upload local files in one tool call. Transcode, run raw FFmpeg, burn captions, and add watermarks over REST. Free tier.
 - [woladi/macos-vision-mcp](https://github.com/woladi/macos-vision-mcp) [![macos-vision-mcp MCP server](https://glama.ai/mcp/servers/woladi/macos-vision-mcp/badges/score.svg)](https://glama.ai/mcp/servers/woladi/macos-vision-mcp) 📇 🏠 🍎 - Local OCR and image analysis via Apple Vision Framework. Wraps macOS's native Vision API to expose OCR for images and PDFs (with reading-order paragraphs, bounding boxes, line/paragraph IDs, and confidence), face / barcode / QR / document-corner detection, and image classification — all as MCP tools any client (Claude Code, Claude Desktop, Cursor, Codex CLI) can call. ~97% token savings vs sending raw images. Fully offline, no API keys, files never leave the Mac. One-line install: `npx -y macos-vision-mcp`.
+
+### ✍️ <a name="natural-language-processing"></a>Natural Language Processing
+
+Morphological analysis, tokenization, part-of-speech tagging, and spell/grammar checking for natural-language text.
+
+- [gih2yun/bareun-mcp](https://github.com/gih2yun/bareun-mcp) 🎖️ 🏎️ ☁️ - Korean morphological analysis (POS tagging, tokenization) and spelling/spacing/grammar correction via the Bareun (바른) API. Hosted streamable-HTTP MCP server at https://api.bareun.ai/mcp (API-key auth).
 
 ### 🖥️ <a name="os-automation"></a>OS Automation
 
