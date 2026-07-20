@@ -96,6 +96,7 @@ Checkout [awesome-mcp-clients](https://github.com/punkpeye/awesome-mcp-clients/)
 * 📟 - [Embedded system](#embedded-system)
 * 🎓 - [Education](#education)
 * 🛒 - [E-Commerce](#e-commerce)
+* 🧬 - [Earth Sciences](#earth-sciences)
 * 🌳 - [Environment & Nature](#environment-and-nature)
 * 📂 - [File Systems](#file-systems)
 * 💰 - [Finance & Fintech](#finance--fintech)
@@ -1470,6 +1471,12 @@ Provides access to documentation and shortcuts for working on embedded devices.
 - [catallo/misterclaw](https://github.com/catallo/misterclaw) [![catallo/misterclaw MCP server](https://glama.ai/mcp/servers/catallo/misterclaw/badges/score.svg)](https://glama.ai/mcp/servers/catallo/misterclaw) 🏎️ 📟 🏠 🐧 🍎 - MiSTerClaw — MCP remote control for MiSTer-FPGA. Launch games, search ROMs, take screenshots, manage systems, and set up Tailscale VPN. Auto-discovers 70+ systems with dynamic core/ROM scanning.
 - [zackpeters93/ugs-mcp](https://github.com/zackpeters93/ugs-mcp) [![zackpeters93/ugs-mcp MCP server](https://glama.ai/mcp/servers/zackpeters93/ugs-mcp/badges/score.svg)](https://glama.ai/mcp/servers/zackpeters93/ugs-mcp) 🐍 📟 🏠 🍎 - CNC machine control via Universal G-code Sender (GRBL). Jog axes, home, run G-code files, inspect toolpaths, estimate cycle times. Motion commands require two-step token confirmation — Claude cannot move hardware autonomously.
 - [codeofaxel/Kiln](https://github.com/codeofaxel/Kiln) [![codeofaxel/Kiln MCP server](https://glama.ai/mcp/servers/codeofaxel/Kiln/badges/score.svg)](https://glama.ai/mcp/servers/codeofaxel/Kiln) 🐍 📟 🏠 🍎 🪟 🐧 - MCP server that lets AI agents drive real 3D printers end to end — design, slice, queue, monitor via camera, and recover from failures — across Bambu Lab, Creality, Prusa, Elegoo, and more over OctoPrint, Moonraker/Klipper, PrusaLink, and USB. AGPL-3.0, `pip install kiln3d`.
+
+### 🧬 <a name="earth-sciences"></a>Earth Sciences
+
+MCP servers for weather, climate, atmospheric data, and earth observation tools.
+
+- [Tarun-004/Weather-MCP-Server](https://github.com/Tarun-004/Weather-MCP-Server) [![Tarun-004/Weather-MCP-Server MCP server](https://glama.ai/mcp/servers/Tarun-004/Weather-MCP-Server/badges/score.svg)](https://glama.ai/mcp/servers/Tarun-004/Weather-MCP-Server) 🐍 ☁️ 🍎 🪟 🐧 - Real-time weather data server powered by OpenWeatherMap. Provides current conditions, sky state (sunny/cloudy/rainy), air quality index (AQI) with health advisories, and a 5-day plain-English forecast.
 
 ### 🎓 <a name="education"></a>Education
 
