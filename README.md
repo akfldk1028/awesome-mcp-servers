@@ -2388,6 +2388,7 @@ Tools for creating and editing marketing content, working with web meta data, pr
 - [atomno-mcp/mcp-seo-audit](https://github.com/atomno-mcp/mcp-seo-audit) [![atomno-mcp/mcp-seo-audit MCP server](https://glama.ai/mcp/servers/atomno-mcp/mcp-seo-audit/badges/score.svg)](https://glama.ai/mcp/servers/atomno-mcp/mcp-seo-audit) 🐍 ☁️ - Technical SEO audit powered by the detail.web engine. `audit_site(url)` returns a 0-100 health score, issues across 8 categories, and a GEO (Generative Engine Optimization) sub-score for visibility in AI search (ChatGPT, Perplexity, Google AI Overviews). Plus validators for robots.txt, sitemap.xml, JSON-LD, and meta tags. Install: `pipx install atomno-mcp-seo-audit`.
 
 ### 📊 <a name="monitoring"></a>Monitoring
+- [Nareshdevelop/fdl-mcp-server](https://github.com/Nareshdevelop/fdl-mcp-server) [![Nareshdevelop/fdl-mcp-server MCP server](https://glama.ai/mcp/servers/Nareshdevelop/fdl-mcp-server/badges/score.svg)](https://glama.ai/mcp/servers/Nareshdevelop/fdl-mcp-server) 📇 ☁️ - Free SMB website audit + AI-visibility check + redesign preview. 5 tools, no API key required, deterministic scoring.
 
 Access and analyze application monitoring data. Enables AI models to review error reports and performance metrics.
 
